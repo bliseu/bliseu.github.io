@@ -1,6 +1,6 @@
 <span class='anchor' id='news'></span>
 # 🆕 News
-- *2026.12.12*: &nbsp;🎉🎉 "Interfacial charge transfer and electronic modulation in monolayer FeSe on TiO2" is now published online in [**Physica B: Condensed Matter**](https://doi.org/10.1016/j.physb.2026.419827.
+- *2026.12.12*: &nbsp;🎉🎉 "Interfacial charge transfer and electronic modulation in monolayer FeSe on TiO2" is now published online in [**Physica B: Condensed Matter**](https://doi.org/10.1016/j.physb.2026.419827
 ).
 - *2026.09.16*: &nbsp;🎉🎉 "Hierarchical graph learning with superconducting category priors for Tc prediction" is now published online in [**Phys. Rev. B**](https://doi.org/10.1103/xg9l-vx35).
 - *2026.08.28*: &nbsp;🎉🎉 "Hierarchical graph learning with superconducting category priors for Tc prediction" has been accepted for publication in [**Phys. Rev. B**](https://journals.aps.org/prb/accepted/10.1103/xg9l-vx35).
